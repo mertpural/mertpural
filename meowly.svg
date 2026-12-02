@@ -2,7 +2,7 @@
 <rect width="779" height="187" rx="10" fill="#0d1117" stroke="#30363d"/>
 <style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}</style>
 <text x="20" y="32" font-size="15" font-weight="600" fill="#e6edf3">Meowly</text>
-<text x="759" y="32" font-size="12" text-anchor="end" fill="#8b949e">11.0B token · son 12 ay</text>
+<text x="759" y="32" font-size="12" text-anchor="end" fill="#8b949e">11.3B token · son 12 ay</text>
 <defs><clipPath id="c"><rect width="11" height="11" rx="2"/></clipPath></defs>
 <rect x="20" y="52" width="11" height="11" rx="2" fill="#161b22"><title>30 Kas 2025: kullanım yok</title></rect>
 <rect x="20" y="66" width="11" height="11" rx="2" fill="#161b22"><title>1 Ara 2025: kullanım yok</title></rect>
@@ -370,7 +370,8 @@
 <rect x="734" y="136" width="11" height="11" rx="2" fill="#161b22"><title>28 Kas 2026: kullanım yok</title></rect>
 <g transform="translate(748 52)" clip-path="url(#c)" fill-opacity="0.8"><rect y="0.00" width="11" height="8.49" fill="#d97850"/><rect y="8.19" width="11" height="3.11" fill="#6b87e0"/><title>29 Kas 2026: 316.5M token</title></g>
 <g transform="translate(748 66)" clip-path="url(#c)" fill-opacity="0.8"><rect y="0.00" width="11" height="9.45" fill="#d97850"/><rect y="9.15" width="11" height="2.15" fill="#6b87e0"/><title>30 Kas 2026: 386.0M token</title></g>
-<g transform="translate(748 80)" clip-path="url(#c)" fill-opacity="0.6"><rect y="0.00" width="11" height="8.04" fill="#d97850"/><rect y="7.74" width="11" height="3.56" fill="#6b87e0"/><title>1 Ara 2026: 117.1M token</title></g>
+<g transform="translate(748 80)" clip-path="url(#c)" fill-opacity="0.6"><rect y="0.00" width="11" height="6.26" fill="#d97850"/><rect y="5.96" width="11" height="5.34" fill="#6b87e0"/><title>1 Ara 2026: 241.0M token</title></g>
+<g transform="translate(748 94)" clip-path="url(#c)" fill-opacity="0.6"><rect y="0.00" width="11" height="6.01" fill="#d97850"/><rect y="5.71" width="11" height="5.59" fill="#6b87e0"/><title>2 Ara 2026: 120.5M token</title></g>
 <rect x="20" y="164" width="9" height="9" rx="2" fill="#d97850"/>
 <text x="33" y="173" font-size="10" fill="#8b949e">Claude</text>
 <rect x="85" y="164" width="9" height="9" rx="2" fill="#b8b8b8"/>
