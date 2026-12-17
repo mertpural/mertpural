@@ -2,7 +2,7 @@
 <rect width="779" height="187" rx="10" fill="#0d1117" stroke="#30363d"/>
 <style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}</style>
 <text x="20" y="32" font-size="15" font-weight="600" fill="#e6edf3">Meowly</text>
-<text x="759" y="32" font-size="12" text-anchor="end" fill="#8b949e">13.8B token · son 12 ay</text>
+<text x="759" y="32" font-size="12" text-anchor="end" fill="#8b949e">13.9B token · son 12 ay</text>
 <defs><clipPath id="c"><rect width="11" height="11" rx="2"/></clipPath></defs>
 <rect x="20" y="52" width="11" height="11" rx="2" fill="#161b22"><title>14 Ara 2025: kullanım yok</title></rect>
 <rect x="20" y="66" width="11" height="11" rx="2" fill="#161b22"><title>15 Ara 2025: kullanım yok</title></rect>
@@ -371,7 +371,8 @@
 <g transform="translate(748 52)" clip-path="url(#c)" fill-opacity="0.8"><rect y="0.00" width="11" height="6.61" fill="#d97850"/><rect y="6.31" width="11" height="4.21" fill="#b8b8b8"/><rect y="10.21" width="11" height="1.09" fill="#6b87e0"/><title>13 Ara 2026: 300.2M token</title></g>
 <g transform="translate(748 66)" clip-path="url(#c)" fill-opacity="0.8"><rect y="0.00" width="11" height="1.31" fill="#d97850"/><rect y="1.01" width="11" height="10.09" fill="#b8b8b8"/><rect y="10.80" width="11" height="0.50" fill="#6b87e0"/><title>14 Ara 2026: 412.4M token</title></g>
 <g transform="translate(748 80)" clip-path="url(#c)" fill-opacity="0.6"><rect y="0.00" width="11" height="0.94" fill="#d97850"/><rect y="0.64" width="11" height="8.59" fill="#b8b8b8"/><rect y="8.93" width="11" height="2.37" fill="#6b87e0"/><title>15 Ara 2026: 217.3M token</title></g>
-<g transform="translate(748 94)" clip-path="url(#c)" fill-opacity="0.4"><rect y="0.00" width="11" height="9.28" fill="#b8b8b8"/><rect y="8.98" width="11" height="2.32" fill="#6b87e0"/><title>16 Ara 2026: 81.6M token</title></g>
+<g transform="translate(748 94)" clip-path="url(#c)" fill-opacity="0.6"><rect y="0.00" width="11" height="10.41" fill="#b8b8b8"/><rect y="10.11" width="11" height="1.19" fill="#6b87e0"/><title>16 Ara 2026: 206.1M token</title></g>
+<g transform="translate(748 108)" clip-path="url(#c)" fill-opacity="0.4"><rect y="0.00" width="11" height="11.28" fill="#b8b8b8"/><rect y="10.98" width="11" height="0.32" fill="#6b87e0"/><title>17 Ara 2026: 46.5M token</title></g>
 <rect x="20" y="164" width="9" height="9" rx="2" fill="#d97850"/>
 <text x="33" y="173" font-size="10" fill="#8b949e">Claude</text>
 <rect x="85" y="164" width="9" height="9" rx="2" fill="#b8b8b8"/>
